@@ -1,4 +1,4 @@
-![](https://github.com/FirebrandTech/widgets/wiki/content-view.png)
+![](images/content-view.PNG)
 
 ## Inline
 
