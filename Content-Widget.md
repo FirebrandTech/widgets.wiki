@@ -1,3 +1,5 @@
+![](https://github.com/FirebrandTech/widgets/wiki/content-view.png)
+
 ## Inline
 
 ```html
