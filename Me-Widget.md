@@ -1,7 +1,7 @@
+|foo|bar|
+|----|---|
+|![](images/me-opt.png)|![](images/me-open-opt.png)|
 
-<table cellpadding="0" cellspacing="0" width="100%" border="0">
-<tr><td>![](images/me-opt.png)</td><td>![](images/me-open-opt.png)</td></tr>
-</table>
 
 ![](images/me-portal.png)
 
