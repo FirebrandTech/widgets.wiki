@@ -1,9 +1,7 @@
 
-![](images/me-full.png)
-
 ![](images/me-opt.png)
 
-![](images/me-open.PNG)
+![](images/me-open-opt.png)
 
 
 ## Prerequisites
