@@ -1,5 +1,7 @@
 ![](images/content-view.PNG)
 
+![](images/content-edit.PNG)
+
 ## Inline
 
 ```html
