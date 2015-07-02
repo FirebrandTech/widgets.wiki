@@ -1,5 +1,5 @@
 
-![](images/me.PNG)
+![](images/me.jpg)
 
 ![](images/me-open.PNG)
 
@@ -18,6 +18,6 @@ For example this snippet set all available options.
 ```html
 <div data-fc-me="library:true;password:true;billing:true;shipping:true;loginLabel:My Account;history:true;optInMail:true;optInLabel:I would like to receive new book announcements and exclusive discounts. Sign me up."></div>
 ```
-## Options
 
-```
+## Options
+* 
