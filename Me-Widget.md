@@ -1,7 +1,7 @@
-|foo|bar|
-|----|---|
-|![](images/me-opt.png)|![](images/me-open-opt.png)|
 
+![](images/me-opt.png)
+
+![](images/me-open-opt.png)
 
 ![](images/me-portal.png)
 
