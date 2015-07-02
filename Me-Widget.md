@@ -1,5 +1,7 @@
 
-![](images/me.png)
+![](images/me-full.png)
+
+![](images/me-opt.png)
 
 ![](images/me-open.PNG)
 
@@ -20,4 +22,4 @@ For example this snippet set all available options.
 ```
 
 ## Options
-* 
+*
