@@ -1,11 +1,13 @@
 
-![](images/me-opt.png)
+![](images/me-yale.png)
 
-![](images/me-open-opt.png)
+![](images/me-yale-open.png)
+
+![](images/me-yale-settings.png)
 
 ![](images/me-portal.png)
 
-![](images/)
+![](images/me-portal-)
 
 
 ## Prerequisites
