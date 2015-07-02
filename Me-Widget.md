@@ -1,14 +1,10 @@
+## Examples
 
-![](images/me-yale.png)
-
+#### Me Drop-down List 
 ![](images/me-yale-open.png)
 
+#### Me Settings Popup
 ![](images/me-yale-settings.png)
-
-![](images/me-portal.png)
-
-![](images/me-portal-)
-
 
 ## Prerequisites
 Before proceeding make sure to follow the setup steps in **[[Getting Started]]**.
@@ -26,4 +22,13 @@ For example this snippet set all available options.
 ```
 
 ## Options
-*
+|Option|Valid Values|Default Value|Description|
+|------|------------|-------------|-----------|
+|**library**|_true_ or _false_|_false_|If _true_, displays the Library link in the Drop-down List.|
+|**password**|_true_ or _false_|_false_|If _true_, allows user to change password in the Settings Popup.|
+|**billing**|_true_ or false|false|If _true_, allows user to change Billing address in the Settings Popup.|
+|**shipping**|_true_ of _false_|false|If _true_, allows user to change Shipping address in the Settings Popup.|
+|**loginLabel**|text string|_Sign In_|The text shown if the user is not logged in.|
+|**history**|_true_ or _false_|_false_|If _true_, displays the Order History link in the Drop-down List.| 
+|**optInMail**|_true_ of _false_|_false_|If _true_, include the Opt-In-Mail check-box on the Settings Popup.|
+|**optInLabel**|text string|NO DEFAULT|The text shown for the Opt-In-Mail check-box on the Settings Popup.|
