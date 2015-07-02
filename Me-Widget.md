@@ -1,5 +1,5 @@
 
-![](images/me.jpg)
+![](images/me.png)
 
 ![](images/me-open.PNG)
 
