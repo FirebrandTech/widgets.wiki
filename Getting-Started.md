@@ -37,9 +37,7 @@ For example
 ```
 
 ## 3. Include JS
-The following JavaScript should be included at the end of your html just before the closing </body> tag.
-
-      <script type="text/javascript" src="//cloud.firebrandtech.com/widgets/scripts/fcw.js"></script>
+The following JavaScript should be included at the end of your html just before the closing `</body>` tag.
 
 ```html
 <script type="text/javascript" src="//cloud.firebrandtech.com/widgets/scripts/fcw.js"></script>
