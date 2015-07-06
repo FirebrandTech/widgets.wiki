@@ -1,7 +1,7 @@
 Widgets are html code snippets that hook into the Firebrand Cloud Services API V2 to provide Digital eBook Library, Product Catalog, and E commerce Capabilities.  
 
 # Setup Email
-As part of our teams, engagement with you we will send you a Setup Email that contains the following details.
+As part of our teams engagement with you we will send you a Setup Email that contains the following details.
 * **API Key** - This will be a unique key for your application.  It will be used in the steps below.
 * **Override CSS** - This will be a link to the Override CSS we've created to customize the widgets to your current site style.
 
