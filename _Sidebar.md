@@ -1,5 +1,6 @@
-* **[[Home]]**
-* **[[Getting Started]]**
-* **[[Me Widget]]**
-* **[[Cart Badge Widget]]**
+### [[Home]]
+### [[Getting Started]]
+### Widgets
+* **[[Me|Me Widget]]**
+* **[[Cart Badget|Cart Badge Widget]]**
 
