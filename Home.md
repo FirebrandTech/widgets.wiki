@@ -4,3 +4,4 @@ Widgets are snippets of html that can be embedded on your site to provide Book E
 * **[[Getting Started]]**
 * **[[Me Widget]]**
 * **[[Cart Badge Widget]]**
+* **[[Add To Cart Widget]]**
