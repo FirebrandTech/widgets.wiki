@@ -8,7 +8,14 @@ As part of our teams engagement with you we will send you a Setup Email that con
 # Setup Steps
 To insert widgets into your site first do the following steps.  These steps are common for all widgets and should only be applied once per page or page template.
 
-## 1. Include Base CSS
+## 1. Include P3P Meta Tag
+The following element needs to be included between the `<head>`...`</head>` tags on your page.
+
+```html
+<meta http-equiv="P3P" content='CP="CAO PSA OUR"'>
+```
+
+## 2. Include Base CSS
 Widgets use [Bootstrap 3](http://getbootstrap.com) as their foundation.  There are 2 ways to handle styles: With Bootstrap or Without Bootstrap.
 
 ### With Bootstrap
@@ -20,16 +27,11 @@ In most cases, including Bootstrap will be a shorter path to producing well styl
 ### Without Bootstrap
 This capability is coming soon.
 
-## 2. Include Override CSS
+## 3. Include Override CSS
 As part of our customization of widgets for your site, we will create Override CSS specific to your needs.  This will be the last CSS file included.  It should be after all of your site specific CSS link statements.  The actual link to your custom Override CSS will be included in your Setup Email.  In general it will be similar to the following.
 ```html
 <link href="//cloud.firebrandtech.com/your-site/content/widgets.css" rel="stylesheet"/>
 ```
-
-## 3. Include `<head>` elements
-The following element needs to be included between the `<head>`...`</head>` tags on your page.
-
-```<meta http-equiv="P3P" content='CP="CAO PSA OUR"'>```
 
 ## 4. Set Body Attributes
 The following attributes need to be added to the body element in your html.
@@ -37,7 +39,9 @@ The following attributes need to be added to the body element in your html.
 * **data-fc-api** - this will be set to the API Key sent in your Setup Email.
 
 For example
-```html<body data-ng-app="widgets" data-fc-api="46HwX11Q8UK13aOtAYFT8Q">```
+```html
+<body data-ng-app="widgets" data-fc-api="46HwX11Q8UK13aOtAYFT8Q">
+```
 
 ## 5. Include JS
 The following JavaScript should be included at the end of your html just before the closing `</body>` tag.
