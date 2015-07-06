@@ -26,17 +26,20 @@ As part of our customization of widgets for your site, we will create Override C
 <link href="//cloud.firebrandtech.com/your-site/content/widgets.css" rel="stylesheet"/>
 ```
 
-## 3. Set Body Attributes
+## 3. Include `<head>` elements
+The following element needs to be included between the `<head>`...`</head>` tags on your page.
+
+```<meta http-equiv="P3P" content='CP="CAO PSA OUR"'>```
+
+## 4. Set Body Attributes
 The following attributes need to be added to the body element in your html.
 * **data-ng-app** - this should be set to _widgets_.
 * **data-fc-api** - this will be set to the API Key sent in your Setup Email.
 
 For example
-```html
-<body data-ng-app="widgets" data-fc-api="46HwX11Q8UK13aOtAYFT8Q">
-```
+```html<body data-ng-app="widgets" data-fc-api="46HwX11Q8UK13aOtAYFT8Q">```
 
-## 3. Include JS
+## 5. Include JS
 The following JavaScript should be included at the end of your html just before the closing `</body>` tag.
 
 ```html
