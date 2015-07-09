@@ -21,7 +21,7 @@ For example this snippet sets all available options.
 ## Options
 |Option|Valid Values|Default Value|Description|
 |------|------------|-------------|-----------|
-|**type**|_button_ or _link_|_button_|Button or link|
+|**type**|_default_, _primary_, or _link_|_default_|default button, primary button, or link.  These are all Bootstrap button designations.|
 |**buttonText**|text string|_Add to Cart_|The text shown on the button / link|
 |**loadingText**|text string|_Adding to Cart..._|The text shown when the item is in the middle of being added to the cart.  Shows progress.|
 |**ean**|EAN/ISBN-13|NO DEFAULT|The EAN/ISBN-13 of the book to add to the cart.  This is setting is required.|
